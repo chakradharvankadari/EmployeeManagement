@@ -1,0 +1,23 @@
+# Ignore Eclipse project files
+.classpath
+.project
+.settings/
+
+# Ignore VS Code settings folder
+.vscode/
+
+# Ignore compiled class files
+bin/
+*.class
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore logs and temp files
+*.log
+*.tmp
+
+# Ignore Maven or Gradle folders if any (optional)
+target/
+build/
